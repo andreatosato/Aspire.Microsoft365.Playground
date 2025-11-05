@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="M365AgentAspire.TeamsAPI/M365AgentAspire.TeamsAPI.csproj" />
+  <Project Path="M365AgentAspire.AppHost/M365AgentAspire.AppHost.csproj" />
+  <Project Path="M365AgentAspire.EmulatorAPI/M365AgentAspire.EmulatorAPI.csproj" />
+  <Project Path="M365AgentAspire.ServiceDefaults/M365AgentAspire.ServiceDefaults.csproj" />
+</Solution>
